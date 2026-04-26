@@ -1,0 +1,29 @@
+{
+  "name": "my-cli",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/react": "^19.2.14"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "scripts": {
+    "build:p": "bun build index.tsx --compile --outfile cad-cli"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "clipboardy": "^5.3.1",
+    "gradient-string": "^3.0.0",
+    "iconv-lite": "^0.7.2",
+    "ink": "^7.0.1",
+    "ink-select-input": "^6.2.0",
+    "ink-spinner": "^5.0.0",
+    "ink-text-input": "^6.0.0",
+    "meow": "^14.1.0",
+    "react": "^19.2.5",
+    "react-devtools-core": "^7.0.1"
+  }
+}
